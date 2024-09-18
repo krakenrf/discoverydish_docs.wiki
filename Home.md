@@ -4,6 +4,37 @@ The 1.69 GHz feed contains a built-in LNA and filter right at the feed point, wh
 
 ## Discovery Dish: Dish Information
 
+**Diameter:** 700mm
+**Weight (Dish Only):** 0.905 kg
+**Weight (Dish + Mounts):** 1.465 kg
+**Materials (Dish):** Aluminum, Powder Coat
+**Materials (Pipe Guide):** Plastic
+**Materials (L-Bracket):** Steel
+**F/D Ratio:** 0.35
+
+### Discovery Dish Overview
+
+The Discovery Dish is an affordable, small, and lightweight prime focus satellite dish designed for radio hobbyists. Combined with one of our Discovery Dish Feeds it can be used to receive L-band weather satellites, the Hydrogen Line, Inmarsat and S-band satellites. See dd.krakenrf.com for more information about the feeds.
+
+### Shipping and Assembly
+
+The dish ships in three pieces for compact shipping. Assembly is straightforward, requiring only a few bolts. When not in use, the dish can be easily disassembled and stored.
+
+### Mounting Options
+
+The dish includes an L-bracket mount for versatile installation:
+
+* It can be mounted on a vertical mast, with adjustable elevation settings ranging from 0 to 70 degrees.
+* It can also be mounted on a horizontal mast if desired.
+
+The L-bracket accommodates masts with a diameter of 12 mm to 50 mm.
+
+### Materials and Durability
+
+The dish is constructed from high-strength stamped aluminum, featuring wind pass holes for stability.
+
+The aluminum is coated with powder paint to protect against the elements and reduce sunlight reflectivity.
+
 ## Discovery Dish: Feed Information
 
 **Dimensions:** 253 mm (L) x 80 mm (W) x 85 mm (H)
