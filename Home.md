@@ -25,3 +25,7 @@ The 1.69 GHz feed contains a built-in LNA and filter right at the feed point, wh
 * Opening the feed enclosure or removing the feed arm pipe will void the warranty.
 
 ### Discovery Dish: Outdoor Electronics Enclosure Safety and Care
+
+* Do not run mains voltage to the enclosure. The enclosure is designed for 48V DC PoE or lower.
+* Ensure fingers remain away from door pinch points.
+* Handle mounting brackets with caution due to sharp edges.
