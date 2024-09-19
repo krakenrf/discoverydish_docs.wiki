@@ -4,13 +4,13 @@ The 1.69 GHz feed contains a built-in LNA and filter right at the feed point, wh
 
 ## Discovery Dish: Dish Information
 
-**Diameter:** 700mm
-**Weight (Dish Only):** 0.905 kg
-**Weight (Dish + Mounts):** 1.465 kg
-**Materials (Dish):** Aluminum, Powder Coat
-**Materials (Pipe Guide):** Plastic
-**Materials (L-Bracket):** Steel
-**F/D Ratio:** 0.35
+**Diameter:** 700mm<br />
+**Weight (Dish Only):** 0.905 kg<br />
+**Weight (Dish + Mounts):** 1.465 kg<br />
+**Materials (Dish):** Aluminum, Powder Coat<br />
+**Materials (Pipe Guide):** Plastic<br />
+**Materials (L-Bracket):** Steel<br />
+**F/D Ratio:** 0.35<br />
 
 ### Discovery Dish Overview
 
@@ -37,12 +37,12 @@ The aluminum is coated with powder paint to protect against the elements and red
 
 ## Discovery Dish: Feed Information
 
-**Dimensions:** 253 mm (L) x 80 mm (W) x 85 mm (H)
-**Weight:** 0.54 kg
-**IP Rating:** IP65
-**Materials:** Plastic, PCB, Fiberglass, Rubber, Coax Cable, Aluminum
-**Coax Type & Length:** LMR200 (equivalent), 6m
-**Power:** Bias Tee 3.3V – 5V, 120mA
+**Dimensions:** 253 mm (L) x 80 mm (W) x 85 mm (H)<br />
+**Weight:** 0.54 kg<br />
+**IP Rating:** IP65<br />
+**Materials:** Plastic, PCB, Fiberglass, Rubber, Coax Cable, Aluminum<br />
+**Coax Type & Length:** LMR200 (equivalent), 6m<br />
+**Power:** Bias Tee 3.3V – 5V, 120mA<br />
 
 * Designed for prime focus satellite dishes, the Discovery Dish Feed comes in various versions for different applications and satellite bands:
 * Hydrogen Line: 1380 MHz – 1460 MHz. Explore the Galactic Hydrogen Line peak at 1420.42 MHz. Observe the doppler shift caused by galactic spin.
@@ -64,6 +64,21 @@ The aluminum is coated with powder paint to protect against the elements and red
 
 ## Discovery Dish: Outdoor Enclosure Information
 
+**Outer Dimensions:** 321.9mm (L) x 212mm (W) x 94mm (H) <br />
+**Inner Dimensions for Electronics (incl. lid space):** 304.1mm (L) x 184.1mm (W) x 67mm (H)<br />
+**Weight (empty, incl. mounting board):** 2 kg<br />
+**IP Rating: **IP66<br />
+**Material:** Cast Aluminum<br />
+
+The Discovery Dish Outdoor Electronics Enclosure (DDOEE) is a sealed weather-proof metal enclosure designed to mount low voltage electronics like Raspberry Pi boards, POE splitters, and software defined radios. The metal enclosure keeps the sensitive dish antenna shielded from radio frequency interference emanating from the electronic devices within.
+
+The DDOEE is weather-proof with an IP66 rating, suitable for outdoor use. It includes mounts for vertical or horizontal mast/pole and wall installations.
+The DDOEE includes a metal mounting board for grounding electronics, enhancing its shielding capabilities. Electronics can be attached to the board using bolts, washers, nuts, or cable ties (not included).
+
+Three included cable glands feature a split ring design to accommodate small diameter cables with large connector heads while maintaining waterproofing.
+Included are two thermal pads: an 8mm pad to place under the mounting board and a 3mm pad to place under electronics, transforming the enclosure into a large heatsink to cool internal components.
+
+Also included is a screw-in vent with a membrane that allows the enclosure to breathe while maintaining water and dust proofing, helping to prevent internal condensation.
 
 ## Safety and Care
 
