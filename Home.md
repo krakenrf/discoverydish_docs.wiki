@@ -44,12 +44,12 @@ The aluminum is coated with powder paint to protect against the elements and red
 **Coax Type & Length:** LMR200 (equivalent), 6m<br />
 **Power:** Bias Tee 3.3V – 5V, 120mA<br />
 
-* Designed for prime focus satellite dishes, the Discovery Dish Feed comes in various versions for different applications and satellite bands:
+Designed for prime focus satellite dishes, the Discovery Dish Feed comes in various versions for different applications and satellite bands:
 
-* Hydrogen Line: 1380 MHz – 1460 MHz. Explore the Galactic Hydrogen Line peak at 1420.42 MHz. Observe the doppler shift caused by galactic spin.<br />
-* Inmarsat: 1530 MHz – 1610 MHz. Receive signals from Inmarsat satellites like STD-C and AERO data and voice.<br />
-* L-Band Satellites: 1645 MHz - 1714 MHz. Receive high-resolution earth images from L-Band weather satellites like GOES, GK-2A, FengYun, NOAA, METEOR, METOP, Elektro, and more.<br />
-* S-Band Satellites: 2200 MHz – 2300 MHz. Explore S-Band satellites offering weather imagery and data.<br />
+* Hydrogen Line: 1380 MHz – 1460 MHz. Explore the Galactic Hydrogen Line peak at 1420.42 MHz. Observe the doppler shift caused by galactic spin.
+* Inmarsat: 1530 MHz – 1610 MHz. Receive signals from Inmarsat satellites like STD-C and AERO data and voice.
+* L-Band Satellites: 1645 MHz - 1714 MHz. Receive high-resolution earth images from L-Band weather satellites like GOES, GK-2A, FengYun, NOAA, METEOR, METOP, Elektro, and more.
+* S-Band Satellites: 2200 MHz – 2300 MHz. Explore S-Band satellites offering weather imagery and data.
 
 **Key Features**
 
@@ -59,9 +59,9 @@ The aluminum is coated with powder paint to protect against the elements and red
 * Skew Adjustability: Feed head rotates for skew alignment.
 * Weatherproof Enclosure: IP65-rated for standard weather conditions.
 
-**Dish Compatibility:** Best with the Discovery Dish, but works with most prime focus dishes using an adapter
-**Software Information:** For third-party software setup (e.g., SatDump), visit dd.krakenrf.com.
-**Warranty:** One-year warranty against manufacturing defects. Does not cover user-caused or weather-related damage. Refer to the safety and care page for handling instructions.
+**Dish Compatibility:** Best with the Discovery Dish, but works with most prime focus dishes using an adapter<br />
+**Software Information:** For third-party software setup (e.g., SatDump), visit dd.krakenrf.com.<br />
+**Warranty:** One-year warranty against manufacturing defects. Does not cover user-caused or weather-related damage. Refer to the safety and care page for handling instructions.<br />
 
 ## Discovery Dish: Outdoor Enclosure Information
 
