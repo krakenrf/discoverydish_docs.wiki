@@ -45,10 +45,11 @@ The aluminum is coated with powder paint to protect against the elements and red
 **Power:** Bias Tee 3.3V – 5V, 120mA<br />
 
 * Designed for prime focus satellite dishes, the Discovery Dish Feed comes in various versions for different applications and satellite bands:
-* Hydrogen Line: 1380 MHz – 1460 MHz. Explore the Galactic Hydrogen Line peak at 1420.42 MHz. Observe the doppler shift caused by galactic spin.
-* Inmarsat: 1530 MHz – 1610 MHz. Receive signals from Inmarsat satellites like STD-C and AERO data and voice.
-* L-Band Satellites: 1645 MHz - 1714 MHz. Receive high-resolution earth images from L-Band weather satellites like GOES, GK-2A, FengYun, NOAA, METEOR, METOP, Elektro, and more.
-* S-Band Satellites: 2200 MHz – 2300 MHz. Explore S-Band satellites offering weather imagery and data.
+
+* Hydrogen Line: 1380 MHz – 1460 MHz. Explore the Galactic Hydrogen Line peak at 1420.42 MHz. Observe the doppler shift caused by galactic spin.<br />
+* Inmarsat: 1530 MHz – 1610 MHz. Receive signals from Inmarsat satellites like STD-C and AERO data and voice.<br />
+* L-Band Satellites: 1645 MHz - 1714 MHz. Receive high-resolution earth images from L-Band weather satellites like GOES, GK-2A, FengYun, NOAA, METEOR, METOP, Elektro, and more.<br />
+* S-Band Satellites: 2200 MHz – 2300 MHz. Explore S-Band satellites offering weather imagery and data.<br />
 
 **Key Features**
 
