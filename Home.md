@@ -1,6 +1,6 @@
 Discovery Dish is a 70-cm aluminum satellite dish with an active filtered feed. It is designed for receiving real-time weather data from GOES HRIT, GK-2A LRIT, FengYun LRIT, NOAA HRPT, Metop HRPT, Meteor M2 HRPT, and other weather satellites that operate around 1.69 GHz. The dish is designed to only weigh around one kilogram and it splits into three petals, making it easier to ship worldwide. 
 
-The 1.69 GHz feed contains a built-in LNA and filter right at the feed point, which means there is almost no noise figure loss from cables or connectors. The feed electronics are encased in a waterproof enclosure, meaning no external waterproofing work is required. We also have feeds for 1.42 GHz hydrogen line radio astronomy, 1.5 GHz Inmarsat STD-C and AERO and 2.2 GHz S-band satellites.
+The 1.69 GHz feed contains a built-in LNA and filters right at the feed point, which means there is no noise figure loss from cables or connectors. The feed electronics are encased in a waterproof enclosure, meaning no external waterproofing work is required. We also have feeds for 1.42 GHz hydrogen line radio astronomy, 1.5 GHz Inmarsat STD-C and AERO, and 2.2 GHz S-band satellites.
 
 ## Discovery Dish: Dish Information
 
