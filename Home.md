@@ -59,7 +59,7 @@ Designed for prime focus satellite dishes, the Discovery Dish Feed comes in vari
 * Skew Adjustability: Feed head rotates for skew alignment.
 * Weatherproof Enclosure: IP65-rated for standard weather conditions.
 
-**Dish Compatibility:** Best with the Discovery Dish, but works with most prime focus dishes using an adapter<br />
+**Dish Compatibility:** Best with the Discovery Dish, but works with most prime focus dishes using an adapter, including typical 600x900mm WiFi Grid Dishes.<br />
 **Software Information:** For third-party software setup (e.g., SatDump), visit dd.krakenrf.com.<br />
 **Warranty:** One-year warranty against manufacturing defects. Does not cover user-caused or weather-related damage. Refer to the safety and care page for handling instructions.<br />
 
