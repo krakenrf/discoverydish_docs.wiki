@@ -2,6 +2,8 @@ Discovery Dish is a 70-cm aluminum satellite dish with an active filtered feed. 
 
 The 1.69 GHz feed contains a built-in LNA and filters right at the feed point, which means there is no noise figure loss from cables or connectors. The feed electronics are encased in a waterproof enclosure, meaning no external waterproofing work is required. We also have feeds for 1.42 GHz hydrogen line radio astronomy, 1.5 GHz Inmarsat STD-C and AERO, and 2.2 GHz S-band satellites.
 
+**Discovery Dish can be purchased from:** [https://www.crowdsupply.com/krakenrf/discovery-dish](https://www.crowdsupply.com/krakenrf/discovery-dish)
+
 ## Discovery Dish: Dish Information
 
 **Diameter:** 700mm<br />
