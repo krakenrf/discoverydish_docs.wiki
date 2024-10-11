@@ -70,7 +70,7 @@ Designed for prime focus satellite dishes, the Discovery Dish Feed comes in vari
 **Outer Dimensions:** 321.9mm (L) x 212mm (W) x 94mm (H) <br />
 **Inner Dimensions for Electronics (incl. lid space):** 304.1mm (L) x 184.1mm (W) x 67mm (H)<br />
 **Weight (empty, incl. mounting board):** 2 kg<br />
-**IP Rating: **IP66<br />
+**IP Rating:** IP66<br />
 **Material:** Cast Aluminum<br />
 
 The Discovery Dish Outdoor Electronics Enclosure (DDOEE) is a sealed weather-proof metal enclosure designed to mount low voltage electronics like Raspberry Pi boards, POE splitters, and software defined radios. The metal enclosure keeps the sensitive dish antenna shielded from radio frequency interference emanating from the electronic devices within.
