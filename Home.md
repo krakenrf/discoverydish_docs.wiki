@@ -16,8 +16,7 @@ The 1.69 GHz feed contains a built-in LNA and filters right at the feed point, w
 
 ## Discovery Dish Overview
 
-The Discovery Dish is an affordable, small, and lightweight prime-focus satellite dish designed for radio hobbyists. Combined with one of our Discovery Dish antenna feeds it can be used to receive L-band weather satellites, the Hydrogen Line, Inmarsat, and S-band satellites. See dd.krakenrf.com for more information about the feeds.
-
+The Discovery Dish is an affordable, small, and lightweight prime-focus satellite dish designed for radio hobbyists. Combined with one of our Discovery Dish antenna feeds it can be used to receive L-band weather satellites, the Hydrogen Line, Inmarsat, and S-band satellites.
 ## Shipping and Assembly
 
 The dish ships in three pieces for compact shipping. Assembly is straightforward, requiring only a few bolts. When not in use, the dish can be easily disassembled and stored.
@@ -62,7 +61,7 @@ Designed for prime focus satellite dishes, the Discovery Dish Feed comes in vari
 * Weatherproof Enclosure: IP65-rated for standard weather conditions.
 
 **Dish Compatibility:** Best with the Discovery Dish, but works with most prime focus dishes using an adapter, including typical 600x900mm WiFi Grid Dishes.<br />
-**Software Information:** For third-party software setup (e.g., SatDump), visit dd.krakenrf.com.<br />
+**Software Information:** For third-party software setup (e.g., SatDump), see [06. Recommended Software Setup](https://github.com/krakenrf/discoverydish_docs/wiki/06.-Recommended-Software-Setup). <br />
 **Warranty:** One-year warranty against manufacturing defects. Does not cover user-caused or weather-related damage. Refer to the safety and care page for handling instructions.<br />
 
 # Discovery Dish: Outdoor Enclosure Information
